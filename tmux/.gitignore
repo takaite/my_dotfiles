@@ -1,0 +1,14 @@
+# Plugins (Se você usa o TPM, os plugins são baixados aqui)
+# Geralmente é melhor baixar os plugins em cada máquina do que versioná-los
+.config/tmux/plugins/
+
+# Logs de erro e debug do Tmux
+tmux-*.log
+
+# Arquivos temporários de gerenciadores de sessão (como o Resurrect)
+.config/tmux/resurrect/
+.config/tmux/last_resurrect_backup
+
+# Sockets e arquivos de trava
+*.sock
+*.lock
